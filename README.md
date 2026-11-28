@@ -69,7 +69,7 @@ full-stack development and artificial intelligence.
 ## Selected projects
 
 - [Java Shell](https://github.com/Darshan-J-07/java-shell) — Java command interpreter with pipelines, redirection, background jobs, and automated regression tests.
-- [UrbanDesk](https://github.com/Darshan-J-07/civic-desk) — Municipal issue reporting, departmental queues, and SLA tracking.
+- [UrbanDesk](https://github.com/Darshan-J-07/urban-desk) — Municipal issue reporting, departmental queues, and SLA tracking.
 - [Finance Tracker](https://github.com/Darshan-J-07/finance-tracker) — Browser-based income, expense, budget, and savings tracking.
 - [ShopKart](https://github.com/Darshan-J-07/shop-kart) — MERN lab storefront with account, cart, wishlist, and checkout workflows.
 
